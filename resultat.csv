@@ -1,0 +1,6 @@
+Modele,Accuracy
+MLP sans pipeline,0.3425
+Arbre sans pipeline,0.353
+MLP avec pipeline,0.455
+Arbre avec pipeline,0.362
+MLP GridSearch,0.3825
