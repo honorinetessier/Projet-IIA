@@ -1,0 +1,28 @@
+=== Accuracy ===
+MLP sans pipeline,0.3675
+Arbre sans pipeline,0.3515
+MLP avec pipeline,0.4625
+Arbre avec pipeline,0.3535
+MLP GridSearch,0.356
+=== Matrice de confusion ===
+ck,7,0,2,36,353
+Arbre sans pipeline,automobile,162,49,55,44,105
+Arbre sans pipeline,bird,45,140,69,92,43
+Arbre sans pipeline,cat,51,80,131,80,54
+Arbre sans pipeline,deer,53,89,81,127,52
+Arbre sans pipeline,truck,114,41,51,49,143
+MLP avec pipeline,automobile,226,28,26,30,105
+MLP avec pipeline,bird,25,168,84,80,32
+MLP avec pipeline,cat,34,78,174,72,38
+MLP avec pipeline,deer,39,84,89,158,32
+MLP avec pipeline,truck,116,32,21,30,199
+Arbre avec pipeline,automobile,171,41,54,40,109
+Arbre avec pipeline,bird,53,136,70,87,43
+Arbre avec pipeline,cat,43,78,126,81,68
+Arbre avec pipeline,deer,53,93,74,128,54
+Arbre avec pipeline,truck,117,42,44,49,146
+MLP GridSearch,automobile,60,15,155,0,185
+MLP GridSearch,bird,23,86,202,31,47
+MLP GridSearch,cat,26,37,251,20,62
+MLP GridSearch,deer,30,49,216,52,55
+MLP GridSearch,truck,36,14,85,0,263
