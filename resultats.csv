@@ -1,28 +1,28 @@
 === Accuracy ===
-MLP sans pipeline,0.306
-Arbre sans pipeline,0.351
-MLP avec pipeline,0.4755
-Arbre avec pipeline,0.3575
-MLP GridSearch,0.352
+MLP sans pipeline,0.358
+Arbre sans pipeline,0.3615
+MLP avec pipeline,0.483
+Arbre avec pipeline,0.3635
+MLP GridSearch,0.45
 === Matrice de confusion ===
-ne,truck,341,6,1,2,13
-Arbre sans pipeline,automobile,183,49,44,49,100
-Arbre sans pipeline,bird,52,146,90,98,34
-Arbre sans pipeline,cat,54,89,108,83,56
-Arbre sans pipeline,deer,43,101,87,129,42
-Arbre sans pipeline,truck,92,42,52,41,136
-MLP avec pipeline,automobile,224,27,32,30,112
-MLP avec pipeline,bird,24,186,96,86,28
-MLP avec pipeline,cat,24,81,177,68,40
-MLP avec pipeline,deer,18,99,74,179,32
-MLP avec pipeline,truck,87,37,29,25,185
-Arbre avec pipeline,automobile,188,50,39,50,98
-Arbre avec pipeline,bird,54,150,84,92,40
-Arbre avec pipeline,cat,57,92,107,78,56
-Arbre avec pipeline,deer,44,97,90,131,40
-Arbre avec pipeline,truck,92,40,52,40,139
-MLP GridSearch,automobile,133,9,179,12,92
-MLP GridSearch,bird,40,78,221,62,19
-MLP GridSearch,cat,38,31,250,45,26
-MLP GridSearch,deer,33,43,201,104,21
-MLP GridSearch,truck,71,7,137,9,139
+ine,truck,141,1,232,2,4
+Arbre sans pipeline,automobile,149,46,52,51,88
+Arbre sans pipeline,bird,50,151,88,83,39
+Arbre sans pipeline,cat,60,77,141,97,55
+Arbre sans pipeline,deer,49,94,96,119,35
+Arbre sans pipeline,truck,94,33,41,49,163
+MLP avec pipeline,automobile,224,26,32,19,85
+MLP avec pipeline,bird,26,181,82,95,27
+MLP avec pipeline,cat,35,93,181,74,47
+MLP avec pipeline,deer,37,88,69,177,22
+MLP avec pipeline,truck,111,24,29,13,203
+Arbre avec pipeline,automobile,143,45,55,49,94
+Arbre avec pipeline,bird,51,149,89,82,40
+Arbre avec pipeline,cat,64,77,139,90,60
+Arbre avec pipeline,deer,38,104,80,134,37
+Arbre avec pipeline,truck,96,38,40,44,162
+MLP GridSearch,automobile,209,0,64,13,100
+MLP GridSearch,bird,37,74,199,71,30
+MLP GridSearch,cat,38,8,309,34,41
+MLP GridSearch,deer,38,25,199,101,30
+MLP GridSearch,truck,91,0,74,8,207
